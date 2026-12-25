@@ -15,13 +15,29 @@
               "state": {
                 "file": "技术文档/java/liuhaodocs/basejava/docs/java/15-集合进阶-单列集合.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "15-集合进阶-单列集合"
             }
+          },
+          {
+            "id": "338002a90a444832",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.16.2"
+              },
+              "icon": "lucide-book-up",
+              "title": "版本说明 1.16.2"
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -196,7 +212,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "a23aa1c6a370bb77",
+  "active": "338002a90a444832",
   "lastOpenFiles": [
     "技术文档/java/liuhaodocs/basejava/docs/java/16-集合进阶-双列集合Map.md",
     "技术文档/java/liuhaodocs/basejava/docs/java/14-常见算法与Lambda表达式.md",
