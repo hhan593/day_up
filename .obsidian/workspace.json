@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "work/恒信签（sjht-sign）资金支付链路安全自检报告.md",
+                "file": "work/2026年度总结/2026年年度总结.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "恒信签（sjht-sign）资金支付链路安全自检报告"
+              "title": "2026年年度总结"
             }
           }
         ],
@@ -220,6 +220,9 @@
   "active": "338002a90a444832",
   "lastOpenFiles": [
     "work/恒信签（sjht-sign）资金支付链路安全自检报告.md",
+    "work/2026年度总结/未命名.md",
+    "work/2026年度总结/2026年年度总结.md",
+    "work/2026年度总结",
     "技术文档/java/liuhaodocs/basejava/docs/java/16-集合进阶-双列集合Map.md",
     "技术文档/java/liuhaodocs/basejava/docs/java/14-常见算法与Lambda表达式.md",
     "技术文档/java/liuhaodocs/basejava/docs/java/10-ArrayList与学生管理系统.md",
@@ -243,8 +246,6 @@
     "技术文档/java/liuhaodocs/basejava/docs/rabbitmq/基础篇/08-交换机-Fanout.md",
     "技术文档/java/liuhaodocs/basejava/docs/rabbitmq/基础篇/07-Work模型.md",
     "技术文档/java/liuhaodocs/basejava/docs/rabbitmq/基础篇/06-SpringAMQP快速入门.md",
-    "技术文档/java/liuhaodocs/basejava/docs/rabbitmq/基础篇/05-快速入门与数据隔离.md",
-    "技术文档/java/liuhaodocs/basejava/docs/rabbitmq/基础篇/04-RabbitMQ安装与架构.md",
     "技术文档/java/liuhaodocs/basejava/docs/rabbitmq/高级篇",
     "技术文档/java/liuhaodocs/basejava/docs/rabbitmq/附录",
     "技术文档/java/liuhaodocs/basejava/docs/rabbitmq/基础篇",
@@ -254,7 +255,6 @@
     "技术文档/java/liuhaodocs/basejava/docs/juc/06-共享模型之无锁",
     "技术文档/java/liuhaodocs/basejava/docs/juc/05-共享模型之内存",
     "技术文档/java/liuhaodocs/basejava/docs/juc/03-Java线程",
-    "技术文档/java/liuhaodocs/basejava/docs/juc/04-共享模型之管程",
     "技术文档/nest/images/NestJS学习架构示意图.png",
     "技术文档/nest/images/NestJS请求到写入数据全流程示意图.png",
     "技术文档/vue/vue-core/packages-private/sfc-playground/public/logo.svg",
