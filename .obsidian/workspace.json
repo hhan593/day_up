@@ -217,8 +217,9 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "338002a90a444832",
+  "active": "dd812f3372d742f9",
   "lastOpenFiles": [
+    "work/2026年度总结/2026年年度总结.md.bak-20261231",
     "work/2025年度总结/2025年年度总结.md",
     "work/2026年度总结/2026年年度总结.md",
     "work/恒信签（sjht-sign）资金支付链路安全自检报告.md",
@@ -245,7 +246,6 @@
     "技术文档/java/liuhaodocs/basejava/docs/rabbitmq/基础篇/10-声明队列和交换机.md",
     "技术文档/java/liuhaodocs/basejava/docs/rabbitmq/基础篇/09-交换机-Direct与Topic.md",
     "技术文档/java/liuhaodocs/basejava/docs/rabbitmq/基础篇/08-交换机-Fanout.md",
-    "技术文档/java/liuhaodocs/basejava/docs/rabbitmq/基础篇/07-Work模型.md",
     "技术文档/java/liuhaodocs/basejava/docs/rabbitmq/高级篇",
     "技术文档/java/liuhaodocs/basejava/docs/rabbitmq/附录",
     "技术文档/java/liuhaodocs/basejava/docs/rabbitmq/基础篇",
